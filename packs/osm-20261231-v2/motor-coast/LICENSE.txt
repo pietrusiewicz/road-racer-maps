@@ -1,0 +1,4 @@
+© OpenStreetMap contributors
+Source: https://download.geofabrik.de/europe/poland/pomorskie/pomorskie-261231.osm.pbf
+Derived database ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+https://www.openstreetmap.org/copyright
